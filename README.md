@@ -34,6 +34,9 @@ Moje centrum dowodzenia rozproszone na kilku maszynach. Każda ma swoją specyfi
 ## 🚀 Ostatnie Fixy (Knowledge Packs)
 *Najnowsze rozwiązania techniczne:*
 
+* **[PL/EN] [MAME & SDL Audio Dropout & Exit Freeze Fix on PipeWire (Intel SOF)](./fixy/mame-audio.md)**  
+*Fix dźwięku i mrożenia wyjścia MAME / SDL na PipeWire (Intel SOF)* 
+
 * **[PL/EN] [ThinkPad Keyboard Auto-Dimming via rc.local in systemd](./fixy/thinkpad-keyboard-autodim.md)**  
 *Automatyczne wygaszanie klawiatury ThinkPada przez /etc/rc.local (systemd)* 
 

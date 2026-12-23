@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Ścieżka bazowa
-BASE_PATH="/media/klapek"
+BASE_PATH="/run/media/klapek"
 
 # Sprawdzamy czy katalog istnieje, aby uniknąć błędów
 if [ -d "$BASE_PATH" ]; then

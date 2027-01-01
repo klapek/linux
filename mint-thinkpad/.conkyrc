@@ -38,7 +38,7 @@ default_color f2f1f0
 #${voffset 15}${image /home/klapek/Obrazy/cosmos/whirlpool.jpg -p -1,0 -s 250x1280}
 TEXT
 #${nvidia temp}
-${font Ubuntu:style=Bold:pixelsize=15}${alignc}${time %e %B %G}${font Ubuntu:size=9} 
+${font Ubuntu:style=Bold:pixelsize=15}${alignc}${time %e %B %Y}${font Ubuntu:size=9} 
 #${font Ubuntu:style=Bold:pixelsize=20}${alignc}${time %A}${font Ubuntu:size=9}
 ${color2}${goto 86}${font Comic Sans MS:size=18}${time %H}${font Comic Sans MS:size=18}:${time %M}${font Comic Sans MS:size=9}
 # Wywołanie skryptu raz na 30 minut (1800sekund)
